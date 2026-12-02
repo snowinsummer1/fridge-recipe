@@ -11,4 +11,4 @@ fi
 
 echo "Starting Fridge Recipe at http://localhost:8000  (Ctrl+C to stop)"
 ( sleep 2; (open http://localhost:8000/ || xdg-open http://localhost:8000/) >/dev/null 2>&1 ) &
-exec "$PY" -m http.server 8000
+exec "$PY" serve.py

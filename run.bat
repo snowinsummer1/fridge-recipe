@@ -16,7 +16,7 @@ if errorlevel 1 (
 echo Starting Fridge Recipe at http://localhost:8000
 echo Close this window or press Ctrl+C to stop.
 start "" cmd /c "ping -n 3 127.0.0.1 >nul & start http://localhost:8000/"
-%PYCMD% -m http.server 8000
+%PYCMD% serve.py
 echo.
 echo The server stopped. If it is already running in another window, close that one and run this again.
 pause

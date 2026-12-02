@@ -11,7 +11,7 @@
 3. 실행 파일을 엽니다. 서버가 켜지고 브라우저에 사이트가 자동으로 뜹니다.
    - **Windows:** `run.bat` 더블클릭
    - **macOS:** `run.command` 더블클릭 (안 열리면 터미널에서 `chmod +x run.command` 후 다시)
-   - **직접:** 이 폴더에서 `python -m http.server 8000` 실행 후 http://localhost:8000 접속
+   - **직접:** 이 폴더에서 `python serve.py` 실행 후 http://localhost:8000 접속
 4. 끝낼 때는 검은 창(터미널)을 닫습니다.
 
 `index.html`을 그냥 더블클릭하면 레시피 데이터를 못 읽어서 화면이 비어 보입니다. 꼭 위 방법으로 서버를 거쳐 여세요. 사진 인식은 주소가 `localhost:8000`일 때만 동작합니다.
