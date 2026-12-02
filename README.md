@@ -6,7 +6,7 @@
 - 레시피 데이터: 식품의약품안전처 「조리식품의 레시피 DB」(공공데이터). 재료 정리는 자동 처리 결과라 일부 부정확할 수 있습니다.
 
 ## 내 컴퓨터에서 실행하기
-1. 이 저장소를 받습니다 (`git clone https://github.com/snowinsummer1/fridge-recipe.git` 또는 GitHub의 Code → Download ZIP 후 압축 풀기).
+1. 이 저장소를 받습니다 (`git clone https://github.com/snowinsummer1/fridge-recipe.git` 또는 GitHub의 Code → Download ZIP 후 **반드시 압축을 푼 다음**, 풀린 폴더 안에서 실행. ZIP 안에서 바로 실행하면 안 됩니다).
 2. [Python](https://www.python.org/downloads/)이 없으면 설치합니다 (Windows는 설치할 때 "Add python.exe to PATH" 체크).
 3. 실행 파일을 엽니다. 서버가 켜지고 브라우저에 사이트가 자동으로 뜹니다.
    - **Windows:** `run.bat` 더블클릭
